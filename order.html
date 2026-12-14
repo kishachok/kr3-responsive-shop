@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление заявки — Учебный магазин</title>
+  <meta name="description" content="Форма оформления заявки на товар.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="МойМагазин — на главную">МойМагазин</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню навигации">
+        <span class="menu-toggle__line"></span><span class="menu-toggle__line"></span><span class="menu-toggle__line"></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Главная</a></li>
+          <li><a href="catalog.html" class="main-nav__link">Каталог</a></li>
+          <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <div class="container"><ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html" class="breadcrumbs__link">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page"><span class="breadcrumbs__current">Оформление заявки</span></li>
+      </ol></div>
+    </nav>
+
+    <section class="order-section" aria-labelledby="order-title">
+      <div class="container order-section__inner">
+        <h1 id="order-title" class="order-section__title">Оформление заявки</h1>
+        <p class="order-section__subtitle">Заполните форму — мы свяжемся с вами для уточнения деталей.</p>
+
+        <form class="order-form" id="order-form" novalidate>
+          <input type="hidden" id="selected-product" name="product" value="">
+          <p class="order-form__product" id="order-product-label" aria-live="polite"></p>
+
+          <div class="form-group">
+            <label for="order-name" class="form-label">Имя <span class="form-required" aria-hidden="true">*</span></label>
+            <input type="text" id="order-name" name="name" class="form-input" required autocomplete="name" placeholder="Введите ваше имя">
+          </div>
+          <div class="form-group">
+            <label for="order-email" class="form-label">E-mail <span class="form-required" aria-hidden="true">*</span></label>
+            <input type="email" id="order-email" name="email" class="form-input" required autocomplete="email" placeholder="example@mail.ru">
+          </div>
+          <div class="form-group">
+            <label for="order-phone" class="form-label">Телефон <span class="form-required" aria-hidden="true">*</span></label>
+            <input type="tel" id="order-phone" name="phone" class="form-input" required autocomplete="tel" placeholder="+7 (900) 000-00-00">
+            <small class="form-hint">Формат: +7 (900) 000-00-00</small>
+          </div>
+          <div class="form-group">
+            <label for="order-date" class="form-label">Удобная дата связи</label>
+            <input type="date" id="order-date" name="date" class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="order-topic" class="form-label">Тема заявки <span class="form-required" aria-hidden="true">*</span></label>
+            <select id="order-topic" name="topic" class="form-select" required>
+              <option value="">Выберите тему</option>
+              <option value="order">Заказ товара</option>
+              <option value="consult">Консультация</option>
+              <option value="delivery">Доставка</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="order-comment" class="form-label">Комментарий</label>
+            <textarea id="order-comment" name="comment" class="form-textarea" rows="4" placeholder="Укажите модель или пожелания"></textarea>
+          </div>
+          <div class="form-group form-group--checkbox">
+            <input type="checkbox" id="order-agree" name="agree" class="form-checkbox" required>
+            <label for="order-agree" class="form-label form-label--inline">Я согласен на обработку данных <span class="form-required" aria-hidden="true">*</span></label>
+          </div>
+          <div class="form-actions">
+            <button type="reset" class="btn btn--secondary">Очистить</button>
+            <button type="submit" class="btn btn--primary">Отправить заявку</button>
+          </div>
+        </form>
+
+        <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+          <p>✅ Заявка успешно отправлена! Мы свяжемся с вами в ближайшее время.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer__inner"><p class="footer__copy">© 2026 Учебный проект. Все права защищены.</p><p class="footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

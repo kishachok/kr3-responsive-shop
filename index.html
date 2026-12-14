@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учебный интернет-магазин — Главная</title>
+  <meta name="description" content="Учебный интернет-магазин электроники: платы Arduino Uno, Micro, Nano.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="МойМагазин — на главную">МойМагазин</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню навигации">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link main-nav__link--active">Главная</a></li>
+          <li><a href="catalog.html" class="main-nav__link">Каталог</a></li>
+          <li><a href="#popular" class="main-nav__link">Популярные товары</a></li>
+          <li><a href="#advantages" class="main-nav__link">Преимущества</a></li>
+          <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title">Учебный интернет-магазин</h1>
+          <p class="hero__description">Это стартовая страница учебного frontend-проекта. В дальнейшем на её основе будет разработан многостраничный сайт интернет-магазина или каталога услуг.</p>
+          <a href="#popular" class="btn btn--primary">Перейти к товарам</a>
+        </div>
+        <div class="hero__image">
+          <!-- Если у тебя нет этих файлов — создай копии или удали блок -->
+          <img src="images/hero.jpg"
+               alt="Рабочее место с платами Arduino" 
+               width="640" height="480" 
+               loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages" class="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <h2 id="advantages-title" class="section-title">Преимущества проекта</h2>
+        <ul class="advantages__list">
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">📄</span><h3 class="advantages__item-title">Понятная HTML-структура</h3><p class="advantages__item-text">Семантическая разметка для доступности и SEO.</p></li>
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">🏷️</span><h3 class="advantages__item-title">Семантические блоки</h3><p class="advantages__item-text">header, nav, main, section, footer.</p></li>
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">🎨</span><h3 class="advantages__item-title">Внешний CSS</h3><p class="advantages__item-text">Разделение структуры и оформления.</p></li>
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">🚀</span><h3 class="advantages__item-title">Готовность к расширению</h3><p class="advantages__item-text">Масштабируемая структура проекта.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="popular" class="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <h2 id="popular-title" class="section-title">Популярные товары</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="images/ArduinoUno.jpg"
+                   alt="Плата Arduino Uno, вид сверху" 
+                   width="480" height="360" 
+                   loading="lazy">
+
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Arduino Uno</h3>
+              <p class="product-card__description">Классическая универсальная плата для начинающих.</p>
+              <p class="product-card__price">500 ₽</p>
+              <div class="product-card__actions">
+                <a href="product.html?product=uno" class="btn btn--secondary">Подробнее</a>
+                <a href="order.html?product=uno" class="btn btn--primary">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="images/ArduinoMicro.jpg"
+                   alt="Плата Arduino Micro, компактный вид" 
+                   width="480" height="360" 
+                   loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Arduino Micro</h3>
+              <p class="product-card__description">Универсальная плата для маленьких проектов.</p>
+              <p class="product-card__price">636 ₽</p>
+              <div class="product-card__actions">
+                <a href="product.html?product=micro" class="btn btn--secondary">Подробнее</a>
+                <a href="order.html?product=micro" class="btn btn--primary">Заказать</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="images/ArduinoNano.jpg"
+                   alt="Плата Arduino Nano, миниатюрный вид" 
+                   width="480" height="360" 
+                   loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Arduino Nano</h3>
+              <p class="product-card__description">Плата для самых маленьких проектов.</p>
+              <p class="product-card__price">631 ₽</p>
+              <div class="product-card__actions">
+                <a href="product.html?product=nano" class="btn btn--secondary">Подробнее</a>
+                <a href="order.html?product=nano" class="btn btn--primary">Заказать</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" aria-labelledby="info-title">
+      <div class="container">
+        <h2 id="info-title" class="section-title">Информация для студентов</h2>
+        <p>На следующих практических занятиях проект будет расширяться: появятся формы, дополнительные страницы, Flex/Grid, БЭМ-структура и адаптивная версия сайта.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2026 Учебный проект. Все права защищены.</p>
+      <p class="footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

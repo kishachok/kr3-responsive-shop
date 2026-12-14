@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Учебный магазин</title>
+  <meta name="description" content="Контактная информация и форма обратной связи.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="МойМагазин — на главную">МойМагазин</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню навигации">
+        <span class="menu-toggle__line"></span><span class="menu-toggle__line"></span><span class="menu-toggle__line"></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Главная</a></li>
+          <li><a href="catalog.html" class="main-nav__link">Каталог</a></li>
+          <li><a href="index.html#popular" class="main-nav__link">Популярные товары</a></li>
+          <li><a href="contacts.html" class="main-nav__link main-nav__link--active">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <div class="container"><ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html" class="breadcrumbs__link">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page"><span class="breadcrumbs__current">Контакты</span></li>
+      </ol></div>
+    </nav>
+
+    <section class="page-header"><div class="container"><h1 class="page-header__title">Контакты</h1></div></section>
+
+    <section class="contacts-section">
+      <div class="container contacts-section__inner">
+        <div class="contacts-info">
+          <h2 class="contacts-info__title">Как с нами связаться</h2>
+          <address class="contacts-info__list">
+            <div class="contacts-info__item"><h3 class="contacts-info__item-title">Адрес</h3><p>Улица Пушкина, дом Калатушкина</p></div>
+            <div class="contacts-info__item"><h3 class="contacts-info__item-title">Телефон</h3><p><a href="tel:+79001234567" class="contacts-info__link">+7 (900) 123-45-67</a></p></div>
+            <div class="contacts-info__item"><h3 class="contacts-info__item-title">E-mail</h3><p><a href="mailto:info@myshop.example" class="contacts-info__link">info@myshop.example</a></p></div>
+            <div class="contacts-info__item"><h3 class="contacts-info__item-title">Режим работы</h3><p>Пн–Пт: 9:00–18:00, Сб–Вс: выходной</p></div>
+          </address>
+        </div>
+
+        <div class="contacts-form-wrapper">
+          <h2 class="contacts-form__title">Напишите нам</h2>
+          <form class="order-form" id="contacts-form" novalidate>
+            <div class="form-group"><label for="c-name" class="form-label">Имя <span class="form-required" aria-hidden="true">*</span></label><input type="text" id="c-name" name="name" class="form-input" required autocomplete="name"></div>
+            <div class="form-group"><label for="c-email" class="form-label">E-mail <span class="form-required" aria-hidden="true">*</span></label><input type="email" id="c-email" name="email" class="form-input" required autocomplete="email"></div>
+            <div class="form-group"><label for="c-phone" class="form-label">Телефон</label><input type="tel" id="c-phone" name="phone" class="form-input" autocomplete="tel"></div>
+            <div class="form-group"><label for="c-topic" class="form-label">Тема <span class="form-required" aria-hidden="true">*</span></label><select id="c-topic" name="topic" class="form-select" required><option value="">Выберите тему</option><option>Заказ товара</option><option>Консультация</option><option>Доставка</option><option>Другое</option></select></div>
+            <div class="form-group"><label for="c-msg" class="form-label">Сообщение <span class="form-required" aria-hidden="true">*</span></label><textarea id="c-msg" name="message" class="form-textarea" rows="5" required></textarea></div>
+            <div class="form-group form-group--checkbox"><input type="checkbox" id="c-agree" name="agree" class="form-checkbox" required><label for="c-agree" class="form-label form-label--inline">Я согласен на обработку данных</label></div>
+            <div class="form-actions"><button type="reset" class="btn btn--secondary">Очистить</button><button type="submit" class="btn btn--primary">Отправить</button></div>
+          </form>
+          <div class="form-success" id="contacts-form-success" role="status" aria-live="polite" hidden><p>✅ Сообщение успешно отправлено!</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer__inner"><p class="footer__copy">© 2026 Учебный проект. Все права защищены.</p><p class="footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

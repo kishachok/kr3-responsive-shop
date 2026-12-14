@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Товар — Учебный магазин</title>
+  <meta name="description" content="Карточка товара учебного интернет-магазина.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="МойМагазин — на главную">МойМагазин</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню навигации">
+        <span class="menu-toggle__line"></span><span class="menu-toggle__line"></span><span class="menu-toggle__line"></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Главная</a></li>
+          <li><a href="catalog.html" class="main-nav__link">Каталог</a></li>
+          <li><a href="index.html#popular" class="main-nav__link">Популярные товары</a></li>
+          <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <div class="container"><ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html" class="breadcrumbs__link">Главная</a></li>
+        <li class="breadcrumbs__item"><a href="catalog.html" class="breadcrumbs__link">Каталог</a></li>
+        <li class="breadcrumbs__item" aria-current="page"><span class="breadcrumbs__current" id="crumb-name">Товар</span></li>
+      </ol></div>
+    </nav>
+
+    <section class="product-detail" aria-labelledby="product-title">
+      <div class="container product-detail__inner">
+        <div class="product-detail__image">
+          <img id="product-img" src="images/ArduinoUno.jpg"
+               alt="Плата Arduino Uno"
+               width="640" height="480" 
+               loading="eager">
+        </div>
+        <div class="product-detail__info">
+          <h1 id="product-title" class="product-detail__title">Arduino Uno</h1>
+          <p class="product-detail__price" id="product-price">500 ₽</p>
+          <p class="product-detail__description" id="product-desc">Описание товара.</p>
+          <a href="order.html" id="product-order-link" class="btn btn--primary">Оформить заявку</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-specs" aria-labelledby="specs-title">
+      <div class="container">
+        <h2 id="specs-title" class="section-title">Характеристики</h2>
+        <div class="table-wrapper">
+          <table class="product-table">
+            <caption class="visually-hidden">Технические характеристики товара</caption>
+            <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+            <tbody id="specs-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer__inner"><p class="footer__copy">© 2026 Учебный проект. Все права защищены.</p><p class="footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

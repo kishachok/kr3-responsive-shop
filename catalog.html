@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Учебный магазин</title>
+  <meta name="description" content="Каталог товаров учебного интернет-магазина: платы Arduino.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="МойМагазин — на главную">МойМагазин</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню навигации">
+        <span class="menu-toggle__line"></span><span class="menu-toggle__line"></span><span class="menu-toggle__line"></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">Главная</a></li>
+          <li><a href="catalog.html" class="main-nav__link main-nav__link--active">Каталог</a></li>
+          <li><a href="index.html#popular" class="main-nav__link">Популярные товары</a></li>
+          <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <div class="container"><ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html" class="breadcrumbs__link">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page"><span class="breadcrumbs__current">Каталог</span></li>
+      </ol></div>
+    </nav>
+
+    <section class="page-header"><div class="container"><h1 class="page-header__title">Каталог товаров</h1></div></section>
+
+    <section class="catalog">
+      <div class="container catalog__inner">
+        <aside class="catalog-filter" aria-labelledby="filter-title">
+          <h2 id="filter-title" class="catalog-filter__title">Категория</h2>
+          <button type="button" class="catalog-filter__toggle" aria-expanded="false" aria-controls="filter-content">Показать фильтры</button>
+          <div class="catalog-filter__content" id="filter-content">
+            <form class="filter-form" id="filter-form">
+              <fieldset class="filter-form__group">
+                <legend class="filter-form__legend">Модели</legend>
+                <div class="filter-form__item"><input type="checkbox" id="f-uno" name="model" value="uno" checked><label for="f-uno">Arduino Uno</label></div>
+                <div class="filter-form__item"><input type="checkbox" id="f-micro" name="model" value="micro"><label for="f-micro">Arduino Micro</label></div>
+                <div class="filter-form__item"><input type="checkbox" id="f-nano" name="model" value="nano"><label for="f-nano">Arduino Nano</label></div>
+              </fieldset>
+              <fieldset class="filter-form__group">
+                <legend class="filter-form__legend">Цена, ₽</legend>
+                <div class="filter-form__price">
+                  <label for="price-min" class="visually-hidden">Минимальная цена</label>
+                  <input type="number" id="price-min" name="price-min" class="form-input" placeholder="от" min="0">
+                  <span aria-hidden="true">—</span>
+                  <label for="price-max" class="visually-hidden">Максимальная цена</label>
+                  <input type="number" id="price-max" name="price-max" class="form-input" placeholder="до" min="0">
+                </div>
+              </fieldset>
+              <button type="submit" class="btn btn--primary filter-form__submit">Применить</button>
+              <button type="reset" class="btn btn--secondary filter-form__reset">Сбросить</button>
+            </form>
+          </div>
+        </aside>
+
+        <div class="catalog-products">
+          <div class="product-grid">
+            <!-- Те же 3 карточки, что на главной, но с h2 вместо h3 -->
+            <article class="product-card">
+              <div class="product-card__image"><img src="images/ArduinoUno.jpg", alt="Плата Arduino Uno, вид сверху" width="480" height="360" loading="lazy"></div>
+              <div class="product-card__body">
+                <h2 class="product-card__title">Arduino Uno</h2>
+                <p class="product-card__description">Классическая универсальная плата для начинающих.</p>
+                <p class="product-card__price">500 ₽</p>
+                <div class="product-card__actions"><a href="product.html?product=uno" class="btn btn--secondary">Подробнее</a><a href="order.html?product=uno" class="btn btn--primary">Заказать</a></div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__image"><img src="images/ArduinoMicro.jpg", alt="Плата Arduino Micro, компактный вид" width="480" height="360" loading="lazy"></div>
+              <div class="product-card__body">
+                <h2 class="product-card__title">Arduino Micro</h2>
+                <p class="product-card__description">Универсальная плата для маленьких проектов.</p>
+                <p class="product-card__price">636 ₽</p>
+                <div class="product-card__actions"><a href="product.html?product=micro" class="btn btn--secondary">Подробнее</a><a href="order.html?product=micro" class="btn btn--primary">Заказать</a></div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-card__image"><img src="images/ArduinoNano.jpg", alt="Плата Arduino Nano, миниатюрный вид" width="480" height="360" loading="lazy"></div>
+              <div class="product-card__body">
+                <h2 class="product-card__title">Arduino Nano</h2>
+                <p class="product-card__description">Плата для самых маленьких проектов.</p>
+                <p class="product-card__price">631 ₽</p>
+                <div class="product-card__actions"><a href="product.html?product=nano" class="btn btn--secondary">Подробнее</a><a href="order.html?product=nano" class="btn btn--primary">Заказать</a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer__inner"><p class="footer__copy">© 2026 Учебный проект. Все права защищены.</p><p class="footer__discipline">Дисциплина: Фронтенд и бэкенд разработка</p></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
